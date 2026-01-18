@@ -1,0 +1,12 @@
+{
+  "name": "raycasting",
+  "version": "1.0.0",
+  "description": "2026 Robust Modular Raycaster",
+  "main": "js/main.js",
+  "scripts": {
+    "start": "browser-sync start --server --files 'index.html, js/*.js, assets/*'"
+  },
+  "devDependencies": {
+    "browser-sync": "^3.0.4"
+  }
+}
